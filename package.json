@@ -10,7 +10,7 @@
   "dependencies": {
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
-    "astro": "^7.5.1",
-    "sass": "^1.109.0"
+    "astro": "^7.5.3",
+    "sass": "^2.3.0"
   }
 }
